@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">byteimg.com</domain>
+        <domain includeSubdomains="true">fqnovelpic.com</domain>
+        <domain includeSubdomains="true">pstatp.com</domain>
+        <domain includeSubdomains="true">snssdk.com</domain>
+        <domain includeSubdomains="true">bytedance.com</domain>
+        <domain includeSubdomains="true">zjcdn.com</domain>
+    </domain-config>
+</network-security-config>

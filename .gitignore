@@ -1,0 +1,14 @@
+node_modules/
+.env
+data/
+*.log
+local.properties
+.gradle/
+.kotlin/
+.qoder/
+build/
+app/build/
+keystore/
+keystore.properties
+*.jks
+dist/*.apk
