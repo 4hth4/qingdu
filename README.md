@@ -42,4 +42,4 @@ dist/qingdu-v<version>-release.apk
 
 ## 许可证
 
-本项目仅供学习交流使用，请勿用于任何商业用途。
+本项目基于 [GPL-3.0](LICENSE) 许可证开源发布，仅供学习交流使用。
